@@ -1,0 +1,6 @@
+# dsh-speed-boost：长上下文不拖慢 DSH 界面与响应。
+# 宿主行：挂载开销账本、归档会话压缩器与辅助命令；Web 客户端由 dsh.client 加载。
+- insert:
+    - id: dsh-speed-boost
+      name: 'dsh-speed-boost'
+      config: {}

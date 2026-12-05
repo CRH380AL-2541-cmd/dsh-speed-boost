@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Speed boost",
+    "description": "Keeps long conversations responsive: folds long and old messages, adds a lightweight mode, a per-step overhead ledger, and an archived-session compressor that only ever touches archived sessions idle for 7+ days, with a byte-exact backup first.",
+    "detail": "docs/DETAIL.md"
+  }
+}

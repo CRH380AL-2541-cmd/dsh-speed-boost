@@ -1,0 +1,40 @@
+{
+  "name": "dsh-speed-boost",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "description": "长上下文不拖慢 DSH：折叠渲染 + 轻量模式 + 开销账本 + 归档会话压缩器",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "lib",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "CHANGES.md",
+    "INSTALL.md",
+    "install.ps1",
+    "scripts"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-chat",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
